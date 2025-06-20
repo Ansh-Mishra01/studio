@@ -58,7 +58,7 @@ export const caseStudiesData: CaseStudy[] = [
     solution: "PaintPal AI is a dealer's mini CRM assistant. Key features include: a WhatsApp reply assistant (for shade/stock/prices), a Voice AI call assistant that checks information but never recommends, a CRM-style dashboard for dues, chats, and follow-ups, emotional case alerts with smart escalation to the shop owner (Harsh), and natural tone customization (Formal | Friendly | Hinglish). The guiding principle is “AI as Assistant, Not Boss,” keeping Harsh ji as the primary customer interface.",
     myRole: 'Independent PM | Deep Thinker | Builder',
     toolsUsed: ['Notion', 'Canva', 'Firebase Studio', 'ChatGPT', 'Google Sheets', 'API'],
-    imageUrls: ['https://images.unsplash.com/photo-1716637644831-e046c73be197?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMXx8QWklMjB8ZW58MHx8fHwxNzUwNDE1NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080', 'https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
+    imageUrls: ['https://images.unsplash.com/photo-1716637644831-e046c73be197?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMXx8QWklMjB8ZW58MHx8fHwxNzUwNDE1NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080', 'https://images.unsplash.com/photo-1623685462866-1f6fd75d0f25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxDYWxsaW5nJTIwfGVufDB8fHx8MTc1MDQxODczMXww&ixlib=rb-4.1.0&q=80&w=1080', 'https://placehold.co/600x400.png'],
     dataAiHints: ['crm dashboard', 'ai assistant', 'paint shop'],
     outcomes: 'The solution successfully reduced noise and repeat calls, automated payment reminders, and saved Harsh several hours per week. The project is a testament to deeply research-backed, empathetic product thinking.',
     learnings: 'The importance of human-centered AI design, ensuring AI assists rather than replaces the human element. Validated the power of structured research and lean MVP thinking to address specific user pain points effectively.',
@@ -164,7 +164,7 @@ export const timelineEventsData: TimelineEvent[] = [
     id: 'graduation',
     year: 'BBA – 3rd Year (Pursuing)',
     title: 'MK Ponda College of Business Management, Bhopal',
-    description: 'Currently diving deep into product strategy, business models, and design thinking. Actively building case studies, MVPs, and no-code prototypes.',
+    description: 'Currently diving deep into product strategy, business models, and design thinking.\nActively building case studies, MVPs, and no-code prototypes.',
     icon: GraduationCap,
   },
 ];
