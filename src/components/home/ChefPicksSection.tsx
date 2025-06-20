@@ -91,51 +91,47 @@ export default function ChefPicksSection() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
             <InfoCard title="My Work Ethos" titleEmoji="💼" icon={Briefcase}>
               <blockquote className="italic border-l-4 border-primary pl-4 py-2 bg-secondary/30 rounded-r-md">
-                I&apos;m not just a builder — I’m a <strong>listener</strong>, a <strong>connector</strong>, and a <strong>thought partner</strong>.
-                I approach product and design with a coach mindset: empowering ideas, spotting blind spots, and helping teams move from chaos to clarity.
+                I&apos;m a listener, connector, and thought partner. With a coach mindset, I empower ideas, spot blind spots, and guide teams from chaos to clarity.
               </blockquote>
               <ul className="list-disc list-inside space-y-1 pl-2">
-                <li>I ask the <strong>right questions</strong>, not just give quick answers.</li>
-                <li>I help people <strong>zoom out to strategy</strong> and <strong>zoom in on user pain</strong>.</li>
-                <li>I believe in making people feel <strong>seen, heard, and supported</strong> — not overwhelmed by jargon.</li>
+                <li>I ask insightful questions, balance strategy with user needs, and ensure everyone feels heard and supported without jargon.</li>
               </ul>
               <blockquote className="italic border-l-4 border-primary pl-4 py-2 bg-secondary/30 rounded-r-md">
-                Whether it&apos;s user journeys, career advice, or pitch feedback — I’m the *&quot;Calm Coach&quot;* with frameworks, not force.
+                As the &quot;Calm Coach&quot;, I offer frameworks for user journeys, career advice, and pitch feedback—not force.
               </blockquote>
             </InfoCard>
 
             <InfoCard title="My Interests" titleEmoji="🌱" icon={Brain}>
               <p>Fuel That Feeds My Mind:</p>
               <ul className="list-disc list-inside space-y-1 pl-2">
-                <li>🧠 <strong>Behavioral Design</strong> – Why people do what they do (and how we can shape better habits)</li>
-                <li>📚 <strong>Philosophy + Psychology</strong> – Especially around identity, perception, and emotion</li>
-                <li>🎨 <strong>Visual Storytelling</strong> – Through decks, branding, and poetic product writing</li>
-                <li>🧩 <strong>No-Code Building</strong> – I love rapid prototyping with tools like Firebase, Notion, and GPT</li>
-                <li>🎵 <strong>Music Moodboarding</strong> – Finding that one perfect song for a product vibe or a case study</li>
+                <li>🧠 **Behavioral Design** – Understanding and shaping habits.</li>
+                <li>📚 **Philosophy + Psychology** – Exploring identity, perception, and emotion.</li>
+                <li>🎨 **Visual Storytelling** – Through decks, branding, and poetic product writing.</li>
+                <li>🧩 **No-Code Building** – Rapid prototyping with Firebase, Notion, and GPT.</li>
+                <li>🎵 **Music Moodboarding** – Curating product vibes with the perfect song.</li>
               </ul>
             </InfoCard>
 
             <InfoCard title="My Hobbies" titleEmoji="🏓" icon={Gamepad}>
               <p>What Keeps Me Human:</p>
               <ul className="list-disc list-inside space-y-1 pl-2">
-                <li>🎧 Making emotion-based playlists (yep, I overthink song order )</li>
-                <li>✍️ Journaling + Medium writing — about life, product, and feelings</li>
-                <li>🍜 Cafe hopping to people-watch and take random inspiration notes</li>
-                <li>📹 Creating mock campaigns for imaginary brands</li>
-                <li>🎮 Breaking apps down — like a reverse UX chef dissecting the recipe</li>
+                <li>🎧 Crafting emotion-based playlists (yes, I overthink song order).</li>
+                <li>✍️ Journaling & Medium writing about life, product, and feelings.</li>
+                <li>🍜 Cafe hopping for people-watching and inspiration.</li>
+                <li>📹 Creating mock campaigns for imaginary brands.</li>
+                <li>🎮 Deconstructing apps—like a reverse UX chef.</li>
               </ul>
             </InfoCard>
 
             <InfoCard title="My Personality + Nature" titleEmoji="✨" icon={UserCircle}>
                <blockquote className="italic border-l-4 border-primary pl-4 py-2 bg-secondary/30 rounded-r-md">
-                Calm. Observant. Deeply empathetic.
-                I’m the kind of person who speaks less, <strong>thinks more</strong>, and when I do speak — it’s to <strong>connect</strong>, not just reply.
+                Calm, observant, and deeply empathetic. I think more, speak less, and always aim to connect.
               </blockquote>
               <ul className="list-disc list-inside space-y-1 pl-2">
-                <li>🧘‍♂️ <strong>Introvert with extrovert intuition</strong></li>
-                <li>🧠 <strong>Strategic but grounded</strong> — always seeing the bigger picture</li>
-                <li>💬 <strong>Good with silence, better with stories</strong></li>
-                <li>🎯 <strong>Impact over attention</strong> — I don’t want to be famous, I want to be *remembered*</li>
+                <li>🧘‍♂️ Introvert with extroverted intuition.</li>
+                <li>🧠 Strategic yet grounded, always seeing the bigger picture.</li>
+                <li>💬 Comfortable with silence, better with stories.</li>
+                <li>🎯 Prioritizing impact over attention; aiming to be remembered.</li>
               </ul>
             </InfoCard>
           </div>
