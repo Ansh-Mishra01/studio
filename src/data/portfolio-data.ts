@@ -1,5 +1,6 @@
+
 import type { CaseStudy, Tool, Certification, Skill, Activity, Project, TimelineEvent, Testimonial, Category } from '@/lib/types';
-import { Briefcase, GraduationCap, Lightbulb, Users } from 'lucide-react';
+import { Briefcase, GraduationCap, Lightbulb, Users, Zap, BookOpen, CheckCircle, Target, Settings } from 'lucide-react';
 
 export const categoriesData: Category[] = [
   { id: 'case-studies', title: "Case Studies (Chef's Specials)", emoji: '🧠', description: "Deep dives into my problem-solving adventures and featured work.", href: '/case-studies' },
@@ -20,12 +21,13 @@ export const caseStudiesData: CaseStudy[] = [
     myRole: 'Strategy & Design Thinking Consultant',
     toolsUsed: ['Figma (UI)', 'Canva (Docs)', 'Notion (Process)'],
     imageUrls: ['https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
-    dataAiHints: ['health tech', 'meal plan', 'ui design'],
+    dataAiHints: ['health tech', 'meal plan'],
     outcomes: 'Developed a full funnel strategy, campaign strategy, and a UI prototype. A Framer landing page and outreach email are coming soon.',
     learnings: 'The project highlighted the importance of a thorough design thinking journey, detailed persona creation, and iterative wireframing in developing a user-centric solution. Understanding diverse user needs for hyper-personalization was a key takeaway.',
     category: "Strategy & Design",
     duration: "Ongoing",
     featured: true,
+    review: "This project was a fantastic dive into user-centric problem solving from the ground up!"
   },
   {
     slug: 'neutropix-neurowellness-dtc-brand-strategy',
@@ -36,12 +38,13 @@ export const caseStudiesData: CaseStudy[] = [
     myRole: 'Brand & Product Strategist',
     toolsUsed: ['Canva', 'Notion', 'Google Sheets', 'Google Forms'],
     imageUrls: ['https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
-    dataAiHints: ['wellness brand', 'supplement design', 'marketing strategy'],
+    dataAiHints: ['wellness brand', 'marketing strategy'],
     outcomes: 'Successfully created a full product strategy, marketing funnel, and a prototype. Bonus deliverables included brand collaboration mockups, an influencer marketing plan, and unique product naming.',
     learnings: 'Gained experience in mapping emotional triggers and behavioral psychology insights into tangible design and marketing strategies. Explored effective brand collaboration and influencer engagement models.',
     category: "Brand Strategy & Product Design",
     duration: "Project-based",
     featured: true,
+    review: "Crafting a brand from core human insights was incredibly rewarding."
   },
   {
     slug: 'paintpal-ai-crm-assistant',
@@ -52,23 +55,24 @@ export const caseStudiesData: CaseStudy[] = [
     myRole: 'Independent PM | Deep Thinker | Builder',
     toolsUsed: ['Notion', 'Canva', 'Firebase Studio', 'ChatGPT', 'Google Sheets', 'API'],
     imageUrls: ['https://placehold.co/600x400.png', 'https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
-    dataAiHints: ['crm dashboard', 'ai assistant', 'retail solution'],
+    dataAiHints: ['crm dashboard', 'ai assistant'],
     outcomes: 'The solution successfully reduced noise and repeat calls, automated payment reminders, and saved Harsh several hours per week. The project is a testament to deeply research-backed, empathetic product thinking.',
     learnings: 'The importance of human-centered AI design, ensuring AI assists rather than replaces the human element. Validated the power of structured research and lean MVP thinking to address specific user pain points effectively.',
     category: "Product Management & AI",
     duration: "Project-based",
     featured: true,
+    review: "A perfect example of how empathy-driven tech can solve real-world problems for small businesses."
   },
 ];
 
 export const toolsData: Tool[] = [
-  { id: 'figma', name: 'Figma', icon: '🎨', description: 'UI/UX prototyping, wireframes, landing pages.', category: 'Design' },
+  { id: 'figma', name: 'Firebase studio', icon: '', description: 'UI/UX prototyping, wireframes, landing pages.', category: 'Design' },
   { id: 'canva', name: 'Canva', icon: '🖼️', description: 'Design storytelling, decks, PDFs, quick graphics.', category: 'Design' },
   { id: 'notion', name: 'Notion', icon: '📝', description: 'Docs, user journey maps, case study writing, project management.', category: 'Productivity' },
   { id: 'google-sheets-excel', name: 'Google Sheets/Excel', icon: '📊', description: 'Market analysis, roadmapping, data storage.', category: 'Analytics' },
   { id: 'miro-figjam', name: 'Miro/FigJam', icon: '💡', description: 'Brainstorms, empathy mapping, workflows, virtual whiteboarding.', category: 'Collaboration' },
   { id: 'typeform-maze', name: 'Typeform/Maze', icon: '❓', description: 'Research, surveys, user testing.', category: 'Analytics' },
-  { id: 'firebase-studio', name: 'Firebase Studio', icon: '🔧', description: 'No-code prototypes and app building.', category: 'Development' },
+  { id: 'firebase-studio-tool', name: 'Firebase Studio', icon: '🔧', description: 'No-code prototypes and app building.', category: 'Development' },
   { id: 'jira', name: 'Jira', icon: '📊', description: 'For agile project management and tracking tasks.', category: 'Productivity' },
   { id: 'google-analytics', name: 'Google Analytics', icon: '📈', description: 'Understanding user behavior and website performance.', category: 'Analytics' },
   { id: 'slack', name: 'Slack', icon: '💬', description: 'Team communication and collaboration hub.', category: 'Communication' },
@@ -111,7 +115,7 @@ export const projectsData: Project[] = [
     techStack: ['Next.js', 'React', 'Tailwind CSS', 'ShadCN', 'Genkit'],
     imageUrl: 'https://placehold.co/400x300.png',
     dataAiHint: 'portfolio website',
-    liveUrl: '#', // Should be the live URL of the portfolio itself
+    liveUrl: '#', 
     emoji: '🍽️'
   },
   {
@@ -121,7 +125,7 @@ export const projectsData: Project[] = [
     techStack: ['Writing', 'Storytelling', 'Product Insights'],
     imageUrl: 'https://placehold.co/400x300.png',
     dataAiHint: 'writing article',
-    liveUrl: '#', // Placeholder for Medium series link
+    liveUrl: '#',
     emoji: '📕'
   },
   {
@@ -131,7 +135,7 @@ export const projectsData: Project[] = [
     techStack: ['Firebase Studio', 'Genkit', 'GPT', 'No-Code Development', 'MVP Strategy'],
     imageUrl: 'https://placehold.co/400x300.png',
     dataAiHint: 'saas dashboard',
-    repoUrl: '#', // Placeholder for a repo if any public
+    repoUrl: '#',
     emoji: '🛠️'
   },
   {
@@ -158,7 +162,6 @@ export const testimonialsData: Testimonial[] = [
   { id: '3', quote: "Working with them was a delight. Great communication skills and a strong commitment to quality work.", author: 'P. Kumar', role: 'Engineering Manager @ InnovateHub' },
 ];
 
-// This is for the AI skill matcher
 export const userPortfolioProjectsForAI: string[] = [];
 
 caseStudiesData.forEach(cs => {
@@ -184,3 +187,5 @@ certificationsData.forEach(cert => {
         `Certification: ${cert.title} by ${cert.issuingBody} (${cert.date}).`
     );
 });
+
+    
