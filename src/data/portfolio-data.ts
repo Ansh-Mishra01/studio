@@ -74,12 +74,8 @@ export const toolsData: Tool[] = [
   { id: 'canva', name: 'Canva', icon: '🖼️', description: 'Design storytelling, decks, PDFs, quick graphics.', category: 'Design' },
   { id: 'notion', name: 'Notion', icon: '📝', description: 'Docs, user journey maps, case study writing, project management.', category: 'Productivity' },
   { id: 'google-sheets-excel', name: 'Google Sheets/Excel', icon: '📊', description: 'Market analysis, roadmapping, data storage.', category: 'Analytics' },
-  { id: 'miro-figjam', name: 'Miro/FigJam', icon: '💡', description: 'Brainstorms, empathy mapping, workflows, virtual whiteboarding.', category: 'Collaboration' },
-  { id: 'typeform-maze', name: 'Typeform/Maze', icon: '❓', description: 'Research, surveys, user testing.', category: 'Analytics' },
-  { id: 'jira', name: 'Jira', icon: '📊', description: 'For agile project management and tracking tasks.', category: 'Productivity' },
-  { id: 'google-analytics', name: 'Google Analytics', icon: '📈', description: 'Understanding user behavior and website performance.', category: 'Analytics' },
-  { id: 'slack', name: 'Slack', icon: '💬', description: 'Team communication and collaboration hub.', category: 'Communication' },
-  { id: 'vscode', name: 'VS Code', icon: '💻', description: 'For when I dabble in frontend code.', category: 'Development' },
+  { id: 'chatgpt', name: 'ChatGPT', icon: '🤖', description: 'AI-powered text generation, brainstorming, and content assistance.', category: 'Productivity' },
+  { id: 'claude', name: 'Claude', icon: '💡', description: 'AI assistant for research, summarization, and creative ideation.', category: 'Productivity' },
 ];
 
 export const certificationsData: Certification[] = [
@@ -208,3 +204,8 @@ activitiesData.forEach(activity => {
     );
 });
 
+toolsData.forEach(tool => {
+  userPortfolioProjectsForAI.push(
+    `Tool: ${tool.name} (${tool.category}) - ${tool.description || ''}`
+  );
+});
