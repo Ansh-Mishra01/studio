@@ -1,10 +1,11 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import type { CaseStudy } from '@/lib/types';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { CheckCircle, Users, Settings, Target, Zap, BookOpen, Link2, FileText, Video, Presentation } from 'lucide-react';
+import { CheckCircle, Users, Settings, Target, Zap, BookOpen, Link2, FileText, Video, Presentation, FileInput } from 'lucide-react';
 
 interface CaseStudyDetailProps {
   caseStudy: CaseStudy;
@@ -26,7 +27,7 @@ const SectionCard: React.FC<{title: string, icon: React.ElementType, children: R
 
 
 export default function CaseStudyDetail({ caseStudy }: CaseStudyDetailProps) {
-  const showDiveDeeperSection = caseStudy.notionLink || caseStudy.pitchVideoLink || caseStudy.pitchDeckLink;
+  const showDiveDeeperSection = caseStudy.notionLink || caseStudy.pitchVideoLink || caseStudy.pitchDeckLink || caseStudy.googleFormLink;
   return (
     <article className="max-w-4xl mx-auto py-8 md:py-12 px-4">
       <header className="mb-10 text-center">
@@ -39,12 +40,12 @@ export default function CaseStudyDetail({ caseStudy }: CaseStudyDetailProps) {
 
       <div className="space-y-10">
         <SectionCard title="The Problem Slice 🧐" icon={Target}>
-          <p>{caseStudy.problem}</p>
+          <p className="whitespace-pre-line">{caseStudy.problem}</p>
         </SectionCard>
 
         <SectionCard title="My Secret Sauce (What I Did) 🧑‍🍳" icon={Users}>
           <p className="font-semibold mb-2">My Role: {caseStudy.myRole}</p>
-          <p>{caseStudy.solution}</p>
+          <p className="whitespace-pre-line">{caseStudy.solution}</p>
         </SectionCard>
 
         <SectionCard title="Kitchen Tools 🛠️" icon={Settings}>
@@ -76,11 +77,11 @@ export default function CaseStudyDetail({ caseStudy }: CaseStudyDetailProps) {
         )}
 
         <SectionCard title="The Delicious Outcomes 🏆" icon={Zap}>
-          <p>{caseStudy.outcomes}</p>
+          <p className="whitespace-pre-line">{caseStudy.outcomes}</p>
         </SectionCard>
 
         <SectionCard title="Food for Thought (Learnings) 🧠" icon={BookOpen}>
-          <p>{caseStudy.learnings}</p>
+          <p className="whitespace-pre-line">{caseStudy.learnings}</p>
         </SectionCard>
 
         {caseStudy.review && (
@@ -118,6 +119,13 @@ export default function CaseStudyDetail({ caseStudy }: CaseStudyDetailProps) {
                 <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary/10">
                   <Link href={caseStudy.pitchDeckLink} target="_blank" rel="noopener noreferrer">
                     <Presentation className="mr-2 h-4 w-4" /> View Pitch Deck
+                  </Link>
+                </Button>
+              )}
+              {caseStudy.googleFormLink && (
+                <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary/10">
+                  <Link href={caseStudy.googleFormLink} target="_blank" rel="noopener noreferrer">
+                    <FileInput className="mr-2 h-4 w-4" /> View Google Form
                   </Link>
                 </Button>
               )}

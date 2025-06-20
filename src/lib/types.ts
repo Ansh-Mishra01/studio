@@ -1,3 +1,4 @@
+
 import type { LucideIcon } from 'lucide-react';
 
 export interface Category {
@@ -27,6 +28,7 @@ export interface CaseStudy {
   notionLink?: string;
   pitchVideoLink?: string;
   pitchDeckLink?: string;
+  googleFormLink?: string;
 }
 
 export interface Tool {

@@ -47,7 +47,8 @@ export const caseStudiesData: CaseStudy[] = [
     category: "Brand Strategy & Product Design",
     duration: "Project-based",
     featured: true,
-    review: "Crafting a brand from core human insights was incredibly rewarding."
+    review: "Crafting a brand from core human insights was incredibly rewarding.",
+    googleFormLink: "https://docs.google.com/forms/d/e/1FAIpQLScQ75qvkzqIaifh_0A4dwA4FENhURGYzAdYZhj9jEk545kfiQ/viewform?edit_requested=true&usp=embed_facebook&usp=embed_facebook"
   },
   {
     slug: 'paintpal-ai-crm-assistant',
