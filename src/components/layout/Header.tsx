@@ -53,34 +53,7 @@ export default function Header() {
            {/* Placeholder for future actions like a theme toggle or login */}
         </div>
 
-        <div className="md:hidden">
-          <Sheet>
-            <SheetTrigger asChild>
-              <Button variant="ghost" size="icon">
-                <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle navigation menu</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent side="right" className="w-[300px] sm:w-[400px] bg-background p-6">
-              <div className="flex flex-col space-y-6">
-                <Link href="/" className="flex items-center space-x-2">
-                  <span role="img" aria-label="Chef emoji" className="text-2xl">🧑‍🍳</span>
-                  <span className="font-headline text-xl font-bold text-primary">Hello, I’m Ansh.</span>
-                </Link>
-                <div className="relative w-full">
-                  <Input
-                    type="search"
-                    placeholder="Search..."
-                    className="pl-8 text-sm bg-background focus-visible:ring-accent"
-                    aria-label="Search portfolio items"
-                  />
-                  <Search className="absolute left-2 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
-                </div>
-                <NavLinks />
-              </div>
-            </SheetContent>
-          </Sheet>
-        </div>
+        {/* The mobile menu button and sheet have been removed from here */}
       </div>
        {/* Desktop Navigation Links - Placed below for Zomato-like secondary nav bar feel */}
        <div className="hidden md:block border-t border-border/40">
