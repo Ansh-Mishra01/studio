@@ -71,7 +71,7 @@ export default function Footer() {
 
         <div className="text-center text-sm text-muted-foreground">
           <p>Coded with ☕. Designed with 🍵. Built in Bhopal.</p>
-          <p>&copy; {new Date().getFullYear()} SkillDigger by Bade Bhai Ji. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Made by Ansh Mishra. All rights reserved.</p>
         </div>
       </div>
     </footer>
