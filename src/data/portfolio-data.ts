@@ -34,13 +34,13 @@ export const caseStudiesData: CaseStudy[] = [
   },
   {
     slug: 'neutropix-neurowellness-dtc-brand-strategy',
-    title: 'Neutropix — NeuroWellness DTC Brand Strategy',
+    title: 'Neutropix - Market & user survey',
     hook: 'Mental wellness meets consumer design: Built product strategy, marketing funnel, and prototype for a functional supplement brand.',
     problem: 'New Direct-to-Consumer (DTC) brands in the NeuroWellness space need a robust product strategy and marketing funnel to effectively reach and engage their target audience in a competitive market.',
     solution: 'Developed a comprehensive product strategy, marketing funnel, and prototype for Neutropix, a functional supplement brand. This involved mapping emotional triggers and behavioral psychology insights into the design. The strategy also included brand collaboration mockups, an influencer marketing angle, and product naming.',
     myRole: 'Brand & Product Strategist',
     toolsUsed: ['Canva', 'Notion', 'Google Sheets', 'Google Forms'],
-    imageUrls: ['https://images.unsplash.com/photo-1587440871875-191322ee64b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxSZXNlYXJjaCUyMHxlbnwwfHx8fDE3NTA0MTM5ODR8MA&ixlib=rb-4.1.0&q=80&w=1080', 'https://placehold.co/600x400.png'],
+    imageUrls: ['https://images.unsplash.com/photo-1587440871875-191322ee64b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxSZXNlYXJjaCUyMHxlbnwwfHx8fDE3NTA0MTM5ODR8MA&ixlib=rb-4.1.0&q=80&w=1080', 'https://images.unsplash.com/photo-1615197273962-b111f36c60c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Rm9vZCUyMHN1cnZleXxlbnwwfHx8fDE3NTA0MTc2MzB8MA&ixlib=rb-4.1.0&q=80&w=1080'],
     dataAiHints: ['wellness brand', 'marketing strategy'],
     outcomes: 'Successfully created a full product strategy, marketing funnel, and a prototype. Bonus deliverables included brand collaboration mockups, an influencer marketing plan, and unique product naming.',
     learnings: 'Gained experience in mapping emotional triggers and behavioral psychology insights into tangible design and marketing strategies. Explored effective brand collaboration and influencer engagement models.',
@@ -206,3 +206,4 @@ activitiesData.forEach(activity => {
         `Activity: ${activity.title} (${activity.type}) - ${activity.description || ''} (${activity.date || 'Ongoing'}).`
     );
 });
+
