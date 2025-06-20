@@ -83,7 +83,7 @@ export const toolsData: Tool[] = [
 ];
 
 export const certificationsData: Certification[] = [
-  { id: 'pendo-pm', title: 'Product Management Foundations', issuingBody: 'Pendo.io', date: '2024', emoji: '📘', url: '#' },
+  { id: 'pendo-pm', title: 'Product Management Foundations', issuingBody: 'Pendo.io', date: '2024', emoji: '📘', url: 'https://www.credly.com/badges/b1063807-c695-4c73-9308-52dea23b880f/public_url' },
   { id: 'self-ux-sprints', title: 'UI/UX Design Sprint Projects (NutriFix, Neutropix)', issuingBody: 'Self-led', date: '2023-2024', emoji: '🖱️', url: '#' },
   { id: 'cat-prep', title: 'Data Interpretation & Logical Reasoning Prep', issuingBody: 'CAT 2025 Journey', date: 'Ongoing', emoji: '📊', url: '#' },
 ];
