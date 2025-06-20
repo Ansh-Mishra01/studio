@@ -14,7 +14,7 @@ export const categoriesData: Category[] = [
 export const caseStudiesData: CaseStudy[] = [
   {
     slug: 'nutrifix-personalized-fitness-food-ecosystem',
-    title: 'Nutri-journey ---Personalized Fitness-Food Ecosystem',
+    title: 'Nutri-journey - Personalized functional food-wellness Ecosystem',
     hook: 'A health-tech concept solving lifestyle deficiencies (like PCOD, fatigue, hair fall) with hyper-personalized meal plans.',
     problem: 'Users with lifestyle deficiencies like PCOD, fatigue, or hair fall struggle to find meal plans that cater to their specific dietary needs, allergies, and preferences, leading to frustration and unhealthy eating habits.',
     solution: 'Nutri-journey is a health-tech concept designed to address these issues. It involves a comprehensive design thinking journey, development of user personas, creation of wireframes, and landing page content. The core of Nutri-journey is to provide hyper-personalized meal plans tailored to individual user profiles.',
