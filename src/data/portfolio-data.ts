@@ -19,7 +19,7 @@ export const caseStudiesData: CaseStudy[] = [
     problem: 'Users with lifestyle deficiencies like PCOD, fatigue, or hair fall struggle to find meal plans that cater to their specific dietary needs, allergies, and preferences, leading to frustration and unhealthy eating habits.',
     solution: 'Nutri-journey is a health-tech concept designed to address these issues. It involves a comprehensive design thinking journey, development of user personas, creation of wireframes, and landing page content. The core of Nutri-journey is to provide hyper-personalized meal plans tailored to individual user profiles.',
     myRole: 'Strategy & Design Thinking Consultant',
-    toolsUsed: ['Figma (UI)', 'Canva (Docs)', 'Notion (Process)'],
+    toolsUsed: ['Firebase studio (UI)', 'Canva (Docs)', 'Notion (Process)'],
     imageUrls: ['https://images.unsplash.com/photo-1546069901-ba9599a7e63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxGb29kfGVufDB8fHx8MTc1MDM1MjIwNXww&ixlib=rb-4.1.0&q=80&w=1080', 'https://images.unsplash.com/photo-1542010589005-d1eacc3918f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxOdXRyaXRpb25pc3R8ZW58MHx8fHwxNzUwNDE2NDIyfDA&ixlib=rb-4.1.0&q=80&w=1080'],
     dataAiHints: ['health tech', 'meal plan'],
     outcomes: 'Developed a full funnel strategy, campaign strategy, and a UI prototype. Framer landing page and outreach email are coming soon.',
