@@ -1,118 +1,148 @@
 import type { CaseStudy, Tool, Certification, Skill, Activity, Project, TimelineEvent, Testimonial, Category } from '@/lib/types';
-import { Briefcase, Code, GraduationCap, Lightbulb, Zap, Users, ShieldCheck, Palette, Settings, BarChart2 } from 'lucide-react';
+import { Briefcase, GraduationCap, Lightbulb, Users } from 'lucide-react';
 
 export const categoriesData: Category[] = [
-  { id: 'case-studies', title: 'Case Studies', emoji: '🧠', description: 'Deep dives into my problem-solving adventures.', href: '/case-studies' },
-  { id: 'tools', title: 'Tools & Platforms', emoji: '🛠️', description: 'My favorite gear for building and designing.', href: '/inventory#tools' },
-  { id: 'certifications', title: 'Certifications', emoji: '📜', description: 'Validated skills and continuous learning.', href: '/inventory#certifications' },
-  { id: 'skills', title: 'Skills', emoji: '🎯', description: 'The ingredients I bring to the table.', href: '/inventory#skills' },
-  { id: 'activities', title: 'Curricular & Extra Activities', emoji: '🏆', description: 'Beyond the pixels and code.', href: '/inventory#activities' },
-  { id: 'projects', title: 'Projects I’ve Built', emoji: '✨', description: 'Side dishes and experiments.', href: '/projects' },
+  { id: 'case-studies', title: "Case Studies (Chef's Specials)", emoji: '🧠', description: "Deep dives into my problem-solving adventures and featured work.", href: '/case-studies' },
+  { id: 'tools', title: "Tools & Platforms (My Kitchen Set)", emoji: '🧰', description: "The essential tools and platforms I use to cook up solutions.", href: '/inventory#tools' },
+  { id: 'skills', title: "Skills (My Secret Ingredients)", emoji: '🎯', description: "The key ingredients and capabilities I bring to every project.", href: '/inventory#skills' },
+  { id: 'certifications', title: "Certifications (Sealed Dishes)", emoji: '📜', description: "Official recognitions and validations of my expertise.", href: '/inventory#certifications' },
+  { id: 'activities', title: "Curricular + Extracurricular (Behind the Scenes)", emoji: '🏆', description: "Activities and involvements beyond professional projects.", href: '/inventory#activities' },
+  { id: 'projects', title: "Upcoming Projects & Ideas", emoji: '🔗', description: "A glimpse into what I’m currently building and exploring.", href: '/projects' },
 ];
 
 export const caseStudiesData: CaseStudy[] = [
   {
-    slug: 'nutrifix-personalized-meals',
-    title: 'NutriFix: Personalized Meal Planning',
-    hook: 'Designing personalized meals? That’s NutriFix, served hot.',
-    problem: 'Users struggle to find meal plans that cater to their specific dietary needs, allergies, and preferences, leading to frustration and unhealthy eating habits.',
-    solution: 'NutriFix is a mobile app that uses AI to generate personalized weekly meal plans, complete with recipes and grocery lists, tailored to individual user profiles.',
-    myRole: 'Lead Product Designer & UX Researcher',
-    toolsUsed: ['Figma', 'Miro', 'Maze', 'Google Analytics'],
-    imageUrls: ['https://placehold.co/600x400.png', 'https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
-    dataAiHints: ['health food', 'mobile app', 'user interface'],
-    outcomes: 'Increased user engagement by 40% and a 25% rise in subscription rates within 3 months of launch. Achieved a 4.8-star rating on app stores.',
-    learnings: 'The importance of iterative user testing in refining complex AI-driven features. Balancing personalization with simplicity is key for user adoption.',
-    review: 'This challenge was like a complex recipe with many ingredients. Learned a ton about user-centric AI. Would definitely "eat" this challenge again!',
-    category: "Product Design",
-    duration: "6 Weeks",
-    featured: true,
-  },
-  {
-    slug: 'eco-tracker-app',
-    title: 'EcoTracker: Sustainability Habits',
-    hook: 'Making sustainability a daily habit, one green choice at a time.',
-    problem: 'People want to live more sustainably but lack accessible tools to track their environmental impact and discover actionable steps.',
-    solution: 'EcoTracker is an app that helps users monitor their carbon footprint, adopt eco-friendly habits, and participate in community challenges.',
-    myRole: 'UX/UI Designer',
-    toolsUsed: ['Adobe XD', 'Canva', 'Typeform'],
+    slug: 'nutrifix-personalized-fitness-food-ecosystem',
+    title: 'NutriFix — Personalized Fitness-Food Ecosystem',
+    hook: 'A health-tech concept solving lifestyle deficiencies (like PCOD, fatigue, hair fall) with hyper-personalized meal plans.',
+    problem: 'Users with lifestyle deficiencies like PCOD, fatigue, or hair fall struggle to find meal plans that cater to their specific dietary needs, allergies, and preferences, leading to frustration and unhealthy eating habits.',
+    solution: 'NutriFix is a health-tech concept designed to address these issues. It involves a comprehensive design thinking journey, development of user personas, creation of wireframes, and landing page content. The core of NutriFix is to provide hyper-personalized meal plans tailored to individual user profiles.',
+    myRole: 'Strategy & Design Thinking Consultant',
+    toolsUsed: ['Figma (UI)', 'Canva (Docs)', 'Notion (Process)'],
     imageUrls: ['https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
-    dataAiHints: ['nature sustainability', 'eco friendly', 'mobile analytics'],
-    outcomes: 'Successfully launched MVP to 1000+ beta users, gathering crucial feedback for future iterations. Featured in a local sustainability blog.',
-    learnings: 'Gamification can significantly boost user motivation for behavior change. Clear data visualization is crucial for impact tracking.',
+    dataAiHints: ['health tech', 'meal plan', 'ui design'],
+    outcomes: 'Developed a full funnel strategy, campaign strategy, and a UI prototype. A Framer landing page and outreach email are coming soon.',
+    learnings: 'The project highlighted the importance of a thorough design thinking journey, detailed persona creation, and iterative wireframing in developing a user-centric solution. Understanding diverse user needs for hyper-personalization was a key takeaway.',
+    category: "Strategy & Design",
+    duration: "Ongoing",
     featured: true,
   },
   {
-    slug: 'local-artisan-marketplace',
-    title: 'Artisanal Connect: E-commerce Platform',
-    hook: 'Connecting local artisans with a global audience, handcrafted with love.',
-    problem: 'Local artisans often lack the digital presence and e-commerce tools to reach a wider market for their unique products.',
-    solution: 'An online marketplace designed to showcase and sell products from local artisans, featuring rich storytelling and easy-to-use vendor tools.',
-    myRole: 'Product Management Intern',
-    toolsUsed: ['Notion', 'Jira', 'Google Suite', 'Trello'],
-    imageUrls: ['https://placehold.co/600x400.png'],
-    dataAiHints: ['pottery artisan', 'craft market'],
-    outcomes: 'Onboarded 50+ artisans in the pilot phase. Increased average artisan visibility by 300%.',
-    learnings: 'Understanding the specific needs of non-tech-savvy users is critical for platform adoption. Building trust is paramount in a marketplace setting.',
-    featured: false,
+    slug: 'neutropix-neurowellness-dtc-brand-strategy',
+    title: 'Neutropix — NeuroWellness DTC Brand Strategy',
+    hook: 'Mental wellness meets consumer design: Built product strategy, marketing funnel, and prototype for a functional supplement brand.',
+    problem: 'New Direct-to-Consumer (DTC) brands in the NeuroWellness space need a robust product strategy and marketing funnel to effectively reach and engage their target audience in a competitive market.',
+    solution: 'Developed a comprehensive product strategy, marketing funnel, and prototype for Neutropix, a functional supplement brand. This involved mapping emotional triggers and behavioral psychology insights into the design. The strategy also included brand collaboration mockups, an influencer marketing angle, and product naming.',
+    myRole: 'Brand & Product Strategist',
+    toolsUsed: ['Canva', 'Notion', 'Google Sheets', 'Google Forms'],
+    imageUrls: ['https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
+    dataAiHints: ['wellness brand', 'supplement design', 'marketing strategy'],
+    outcomes: 'Successfully created a full product strategy, marketing funnel, and a prototype. Bonus deliverables included brand collaboration mockups, an influencer marketing plan, and unique product naming.',
+    learnings: 'Gained experience in mapping emotional triggers and behavioral psychology insights into tangible design and marketing strategies. Explored effective brand collaboration and influencer engagement models.',
+    category: "Brand Strategy & Product Design",
+    duration: "Project-based",
+    featured: true,
+  },
+  {
+    slug: 'paintpal-ai-crm-assistant',
+    title: 'PaintPal AI — Dealer’s Mini CRM Assistant for Paint Shops',
+    hook: 'An insight-led solution designed for small paint retailers swamped with customer calls and manual tasks.',
+    problem: 'Small paint shop retailers often handle 20–30 repeated WhatsApp or phone queries daily, manually track pending payments, face shade confusion from customers, and deal with emotional buyer fatigue. This results in significant time loss and potential sales opportunities missed.',
+    solution: "PaintPal AI is a dealer's mini CRM assistant. Key features include: a WhatsApp reply assistant (for shade/stock/prices), a Voice AI call assistant that checks information but never recommends, a CRM-style dashboard for dues, chats, and follow-ups, emotional case alerts with smart escalation to the shop owner (Harsh), and natural tone customization (Formal | Friendly | Hinglish). The guiding principle is “AI as Assistant, Not Boss,” keeping Harsh ji as the primary customer interface.",
+    myRole: 'Independent PM | Deep Thinker | Builder',
+    toolsUsed: ['Notion', 'Canva', 'Firebase Studio', 'ChatGPT', 'Google Sheets', 'API'],
+    imageUrls: ['https://placehold.co/600x400.png', 'https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
+    dataAiHints: ['crm dashboard', 'ai assistant', 'retail solution'],
+    outcomes: 'The solution successfully reduced noise and repeat calls, automated payment reminders, and saved Harsh several hours per week. The project is a testament to deeply research-backed, empathetic product thinking.',
+    learnings: 'The importance of human-centered AI design, ensuring AI assists rather than replaces the human element. Validated the power of structured research and lean MVP thinking to address specific user pain points effectively.',
+    category: "Product Management & AI",
+    duration: "Project-based",
+    featured: true,
   },
 ];
 
 export const toolsData: Tool[] = [
-  { id: 'figma', name: 'Figma', icon: '🎨', description: 'My go-to for UI/UX design, prototyping, and collaboration.', category: 'Design' },
-  { id: 'canva', name: 'Canva', icon: '🖼️', description: 'Quick graphics, presentations, and social media visuals.', category: 'Design' },
-  { id: 'notion', name: 'Notion', icon: '📝', description: 'The brain for all my projects, notes, and documentation.', category: 'Productivity' },
+  { id: 'figma', name: 'Figma', icon: '🎨', description: 'UI/UX prototyping, wireframes, landing pages.', category: 'Design' },
+  { id: 'canva', name: 'Canva', icon: '🖼️', description: 'Design storytelling, decks, PDFs, quick graphics.', category: 'Design' },
+  { id: 'notion', name: 'Notion', icon: '📝', description: 'Docs, user journey maps, case study writing, project management.', category: 'Productivity' },
+  { id: 'google-sheets-excel', name: 'Google Sheets/Excel', icon: '📊', description: 'Market analysis, roadmapping, data storage.', category: 'Analytics' },
+  { id: 'miro-figjam', name: 'Miro/FigJam', icon: '💡', description: 'Brainstorms, empathy mapping, workflows, virtual whiteboarding.', category: 'Collaboration' },
+  { id: 'typeform-maze', name: 'Typeform/Maze', icon: '❓', description: 'Research, surveys, user testing.', category: 'Analytics' },
+  { id: 'firebase-studio', name: 'Firebase Studio', icon: '🔧', description: 'No-code prototypes and app building.', category: 'Development' },
   { id: 'jira', name: 'Jira', icon: '📊', description: 'For agile project management and tracking tasks.', category: 'Productivity' },
-  { id: 'miro', name: 'Miro', icon: '💡', description: 'Virtual whiteboard for brainstorming and workshops.', category: 'Collaboration' },
   { id: 'google-analytics', name: 'Google Analytics', icon: '📈', description: 'Understanding user behavior and website performance.', category: 'Analytics' },
   { id: 'slack', name: 'Slack', icon: '💬', description: 'Team communication and collaboration hub.', category: 'Communication' },
   { id: 'vscode', name: 'VS Code', icon: '💻', description: 'For when I dabble in frontend code.', category: 'Development' },
 ];
 
 export const certificationsData: Certification[] = [
-  { id: 'csm', title: 'Certified ScrumMaster® (CSM)', issuingBody: 'Scrum Alliance', date: '2023', emoji: '🛡️', url: '#' },
-  { id: 'google-ux', title: 'Google UX Design Professional Certificate', issuingBody: 'Coursera / Google', date: '2022', emoji: '🎓', url: '#' },
-  { id: 'digital-marketing', title: 'Advanced Google Analytics', issuingBody: 'Google Skillshop', date: '2023', emoji: '📊', url: '#' },
+  { id: 'pendo-pm', title: 'Product Management Foundations', issuingBody: 'Pendo.io', date: '2024', emoji: '📘', url: '#' },
+  { id: 'self-ux-sprints', title: 'UI/UX Design Sprint Projects (NutriFix, Neutropix)', issuingBody: 'Self-led', date: '2023-2024', emoji: '🖱️', url: '#' },
+  { id: 'cat-prep', title: 'Data Interpretation & Logical Reasoning Prep', issuingBody: 'CAT 2025 Journey', date: 'Ongoing', emoji: '📊', url: '#' },
 ];
 
 export const skillsData: Skill[] = [
-  { id: 'user-research', name: 'User Research', type: 'Hard', description: 'Conducting interviews, surveys, and usability tests.' },
-  { id: 'wireframing', name: 'Wireframing & Prototyping', type: 'Hard', description: 'Creating low to high-fidelity designs.' },
-  { id: 'product-strategy', name: 'Product Strategy', type: 'Hard', description: 'Market analysis, roadmapping, and feature prioritization.' },
-  { id: 'agile-methodologies', name: 'Agile Methodologies', type: 'Hard', description: 'Working in Scrum and Kanban environments.' },
-  { id: 'communication', name: 'Communication', type: 'Soft', description: 'Clear and effective stakeholder communication.' },
-  { id: 'problem-solving', name: 'Problem Solving', type: 'Soft', description: 'Analytical and creative approaches to challenges.' },
-  { id: 'empathy', name: 'Empathy', type: 'Soft', description: 'Understanding user needs and perspectives.' },
-  { id: 'teamwork', name: 'Teamwork & Collaboration', type: 'Soft', description: 'Working effectively in cross-functional teams.' },
+  { id: 'product-strategy', name: 'Product Strategy & Thinking', type: 'Hard', description: 'Developing and executing product roadmaps and strategies.' },
+  { id: 'user-research', name: 'UX Research & Empathy Mapping', type: 'Hard', description: 'Conducting user interviews, surveys, and creating empathy maps.' },
+  { id: 'market-research', name: 'Market Research & Competitive Analysis', type: 'Hard', description: 'Analyzing market trends and competitor landscapes.' },
+  { id: 'journey-mapping', name: 'Customer Journey Mapping', type: 'Hard', description: 'Visualizing and optimizing user experiences.' },
+  { id: 'prd-writing', name: 'Writing PRDs, Epics & Jira Stories', type: 'Hard', description: 'Documenting product requirements and user stories.' },
+  { id: 'product-copywriting', name: 'Storytelling + Copywriting for Product', type: 'Soft', description: 'Crafting compelling narratives and copy for products.' },
+  { id: 'design-thinking', name: 'Design Thinking + Sprint Facilitation', type: 'Hard', description: 'Applying design thinking principles and facilitating sprints.' },
+  { id: 'prototyping', name: 'Visual + No-Code Prototyping', type: 'Hard', description: 'Creating interactive prototypes using visual and no-code tools.' },
+  { id: 'collaboration', name: 'Cross-functional Team Collaboration', type: 'Soft', description: 'Working effectively with diverse teams.' },
+  { id: 'funnel-strategy', name: 'Funnel Strategy, Monetization Concepts', type: 'Hard', description: 'Designing user funnels and exploring monetization models.' },
+  { id: 'personal-branding', name: 'LinkedIn Content + Personal Branding', type: 'Soft', description: 'Building a professional brand and creating engaging content.' },
 ];
 
 export const activitiesData: Activity[] = [
-  { id: 'hackathon-winner', title: 'Hackathon Winner - Innovate Bhopal', description: 'Led a team to 1st place by developing a prototype for a local community support app.', date: '2023', type: 'Extra-Curricular', emoji: '🏆' },
-  { id: 'design-club-lead', title: 'University Design Club Lead', description: 'Organized workshops and guest lectures on design thinking and UX.', date: '2022-2023', type: 'Curricular', emoji: '🎨' },
-  { id: 'volunteer-coding-tutor', title: 'Volunteer Coding Tutor', description: 'Taught basic web development to underprivileged students.', date: 'Summer 2022', type: 'Extra-Curricular', emoji: '❤️' },
+  { id: 'public-speaking-writing', title: 'Public Speaking & Writing', description: 'Reflective essays, product articles, LinkedIn storytelling.', date: 'Ongoing', type: 'Extra-Curricular', emoji: '🎤' },
+  { id: 'content-creation', title: 'Content Creation', description: 'Mock campaigns, brand presence, pitch visuals.', date: 'Ongoing', type: 'Extra-Curricular', emoji: '📹' },
+  { id: 'design-thinker', title: 'Design Thinker at Heart', description: 'Frequent design challenge participant, community projects.', date: 'Ongoing', type: 'Extra-Curricular', emoji: '🎯' },
+  { id: 'philosopher-vibes', title: 'Philosopher Vibes', description: 'Deep thinker, loves behavioral economics, human-centered design.', date: 'Ongoing', type: 'Extra-Curricular', emoji: '🧠' },
+  { id: 'helper-bhai', title: 'Helper Bhai', description: 'Guides friends in CVs, bios, heartbreaks, startups, and storylines.', date: 'Ongoing', type: 'Extra-Curricular', emoji: '💬' },
 ];
 
 export const projectsData: Project[] = [
-  { 
-    id: 'portfolio-v1', 
-    title: 'My First Portfolio Website', 
-    description: 'A simple HTML/CSS portfolio showcasing early design projects. Coded with lots of coffee!', 
-    techStack: ['HTML', 'CSS', 'JavaScript'], 
-    imageUrl: 'https://placehold.co/400x300.png', 
-    dataAiHint: 'website design',
-    liveUrl: '#',
-    emoji: '🌐'
+  {
+    id: 'zomato-portfolio',
+    title: "Zomato-Style Portfolio (This Site!)",
+    description: "Showcasing my profile and projects as the 'dish of the day' 😎. Built with Next.js, Tailwind CSS, ShadCN UI, and Genkit for AI features.",
+    techStack: ['Next.js', 'React', 'Tailwind CSS', 'ShadCN', 'Genkit'],
+    imageUrl: 'https://placehold.co/400x300.png',
+    dataAiHint: 'portfolio website',
+    liveUrl: '#', // Should be the live URL of the portfolio itself
+    emoji: '🍽️'
   },
-  { 
-    id: 'recipe-finder', 
-    title: 'QuickRecipe Finder', 
-    description: 'A small React app to search recipes based on available ingredients. A fun weekend project.', 
-    techStack: ['React', 'API'], 
-    imageUrl: 'https://placehold.co/400x300.png', 
-    dataAiHint: 'cooking app',
-    repoUrl: '#',
-    emoji: '🍳'
+  {
+    id: 'product-se-pyaar-hai',
+    title: "“Product Se Pyaar Hai” Medium Series",
+    description: "A Medium series exploring design, emotions, and decision-making in product development. Sharing insights and stories from the product world.",
+    techStack: ['Writing', 'Storytelling', 'Product Insights'],
+    imageUrl: 'https://placehold.co/400x300.png',
+    dataAiHint: 'writing article',
+    liveUrl: '#', // Placeholder for Medium series link
+    emoji: '📕'
   },
+  {
+    id: 'nocode-saas-mvps',
+    title: "No-Code SaaS MVPs Exploration",
+    description: "Actively exploring Firebase Studio and GPT-based automation to rapidly build and test Software-as-a-Service Minimum Viable Products.",
+    techStack: ['Firebase Studio', 'Genkit', 'GPT', 'No-Code Development', 'MVP Strategy'],
+    imageUrl: 'https://placehold.co/400x300.png',
+    dataAiHint: 'saas dashboard',
+    repoUrl: '#', // Placeholder for a repo if any public
+    emoji: '🛠️'
+  },
+  {
+    id: 'upcoming-competitions',
+    title: "Upcoming Competitions & Challenges",
+    description: "Planning to participate in Tata Imagination Challenge, various Product Hackathons, and NSRCEL Pitch competitions to further hone my skills and build innovative solutions.",
+    techStack: ['Problem Solving', 'Pitching', 'Product Development'],
+    imageUrl: 'https://placehold.co/400x300.png',
+    dataAiHint: 'team challenge',
+    emoji: '🏁'
+  }
 ];
 
 export const timelineEventsData: TimelineEvent[] = [
@@ -129,6 +159,28 @@ export const testimonialsData: Testimonial[] = [
 ];
 
 // This is for the AI skill matcher
-export const userPortfolioProjectsForAI: string[] = caseStudiesData.map(cs => `${cs.title}: ${cs.hook}. Problem: ${cs.problem} Solution: ${cs.solution} My Role: ${cs.myRole} Tools: ${cs.toolsUsed.join(', ')}`);
-Array.prototype.push.apply(userPortfolioProjectsForAI, projectsData.map(p => `${p.title}: ${p.description} Tech Stack: ${p.techStack.join(', ')}`));
+export const userPortfolioProjectsForAI: string[] = [];
 
+caseStudiesData.forEach(cs => {
+  userPortfolioProjectsForAI.push(
+    `${cs.title}: ${cs.hook}. Role: ${cs.myRole}. Problem: ${cs.problem}. Solution: ${cs.solution}. Tools: ${cs.toolsUsed.join(', ')}. Outcomes: ${cs.outcomes}. Learnings: ${cs.learnings}.`
+  );
+});
+
+projectsData.forEach(p => {
+  userPortfolioProjectsForAI.push(
+    `${p.title}: ${p.description}. Tech Stack: ${p.techStack.join(', ')}.`
+  );
+});
+
+skillsData.forEach(skill => {
+    userPortfolioProjectsForAI.push(
+        `Skill: ${skill.name} (${skill.type}) - ${skill.description || ''}`
+    );
+});
+
+certificationsData.forEach(cert => {
+    userPortfolioProjectsForAI.push(
+        `Certification: ${cert.title} by ${cert.issuingBody} (${cert.date}).`
+    );
+});
