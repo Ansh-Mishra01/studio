@@ -20,7 +20,7 @@ export const caseStudiesData: CaseStudy[] = [
     solution: 'NutriFix is a health-tech concept designed to address these issues. It involves a comprehensive design thinking journey, development of user personas, creation of wireframes, and landing page content. The core of NutriFix is to provide hyper-personalized meal plans tailored to individual user profiles.',
     myRole: 'Strategy & Design Thinking Consultant',
     toolsUsed: ['Figma (UI)', 'Canva (Docs)', 'Notion (Process)'],
-    imageUrls: ['https://images.unsplash.com/photo-1546069901-ba9599a7e63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxGb29kfGVufDB8fHx8MTc1MDM1MjIwNXww&ixlib=rb-4.1.0&q=80&w=1080', 'https://placehold.co/600x400.png'],
+    imageUrls: ['https://images.unsplash.com/photo-1546069901-ba9599a7e63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxGb29kfGVufDB8fHx8MTc1MDM1MjIwNXww&ixlib=rb-4.1.0&q=80&w=1080', 'https://images.unsplash.com/photo-1542010589005-d1eacc3918f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxOdXRyaXRpb25pc3R8ZW58MHx8fHwxNzUwNDE2NDIyfDA&ixlib=rb-4.1.0&q=80&w=1080'],
     dataAiHints: ['health tech', 'meal plan'],
     outcomes: 'Developed a full funnel strategy, campaign strategy, and a UI prototype. Framer landing page and outreach email are coming soon.',
     learnings: 'The project highlighted the importance of a thorough design thinking journey, detailed persona creation, and iterative wireframing in developing a user-centric solution. Understanding diverse user needs for hyper-personalization was a key takeaway.',
@@ -55,7 +55,7 @@ export const caseStudiesData: CaseStudy[] = [
     myRole: 'Independent PM | Deep Thinker | Builder',
     toolsUsed: ['Notion', 'Canva', 'Firebase Studio', 'ChatGPT', 'Google Sheets', 'API'],
     imageUrls: ['https://images.unsplash.com/photo-1716637644831-e046c73be197?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMXx8QWklMjB8ZW58MHx8fHwxNzUwNDE1NzY0fDA&ixlib=rb-4.1.0&q=80&w=1080', 'https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
-    dataAiHints: ['crm dashboard', 'ai assistant'],
+    dataAiHints: ['crm dashboard', 'ai assistant', 'paint shop'],
     outcomes: 'The solution successfully reduced noise and repeat calls, automated payment reminders, and saved Harsh several hours per week. The project is a testament to deeply research-backed, empathetic product thinking.',
     learnings: 'The importance of human-centered AI design, ensuring AI assists rather than replaces the human element. Validated the power of structured research and lean MVP thinking to address specific user pain points effectively.',
     category: "Product Management & AI",
@@ -196,3 +196,4 @@ certificationsData.forEach(cert => {
         `Certification: ${cert.title} by ${cert.issuingBody} (${cert.date}).`
     );
 });
+
