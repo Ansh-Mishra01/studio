@@ -17,7 +17,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start">
           
           <div className="md:col-span-1 space-y-4">
-            <h3 className="text-2xl font-headline font-semibold text-primary">SkillDigger</h3>
+            <h3 className="text-2xl font-headline font-semibold text-primary">Thanks for visiting</h3>
             <p className="text-sm">
               Exploring the delicious intersection of product, design, and technology.
             </p>
