@@ -8,13 +8,13 @@ export const categoriesData: Category[] = [
   { id: 'skills', title: "Skills (My Secret Ingredients)", emoji: '🎯', description: "The key ingredients and capabilities I bring to every project.", href: '/inventory#skills' },
   { id: 'certifications', title: "Certifications (Sealed Dishes)", emoji: '📜', description: "Official recognitions and validations of my expertise.", href: '/inventory#certifications' },
   { id: 'activities', title: "Curricular + Extracurricular (Behind the Scenes)", emoji: '🏆', description: "Activities and involvements beyond professional projects.", href: '/inventory#activities' },
-  { id: 'projects', title: "Upcoming Projects & Ideas", emoji: '🔗', description: "A glimpse into what I’m currently building and exploring.", href: '/projects' },
+  { id: 'projects', title: "Projects I've Built", emoji: '✨', description: "A collection of side projects, experiments, and coding adventures.", href: '/projects' },
 ];
 
 export const caseStudiesData: CaseStudy[] = [
   {
     slug: 'nutrifix-personalized-fitness-food-ecosystem',
-    title: 'NutriFix — Personalized Fitness-Food Ecosystem',
+    title: 'Nutri-journey ---Personalized Fitness-Food Ecosystem',
     hook: 'A health-tech concept solving lifestyle deficiencies (like PCOD, fatigue, hair fall) with hyper-personalized meal plans.',
     problem: 'Users with lifestyle deficiencies like PCOD, fatigue, or hair fall struggle to find meal plans that cater to their specific dietary needs, allergies, and preferences, leading to frustration and unhealthy eating habits.',
     solution: 'NutriFix is a health-tech concept designed to address these issues. It involves a comprehensive design thinking journey, development of user personas, creation of wireframes, and landing page content. The core of NutriFix is to provide hyper-personalized meal plans tailored to individual user profiles.',
@@ -22,7 +22,7 @@ export const caseStudiesData: CaseStudy[] = [
     toolsUsed: ['Figma (UI)', 'Canva (Docs)', 'Notion (Process)'],
     imageUrls: ['https://images.unsplash.com/photo-1546069901-ba9599a7e63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxGb29kfGVufDB8fHx8MTc1MDM1MjIwNXww&ixlib=rb-4.1.0&q=80&w=1080', 'https://placehold.co/600x400.png'],
     dataAiHints: ['health tech', 'meal plan'],
-    outcomes: 'Developed a full funnel strategy, campaign strategy, and a UI prototype. A Framer landing page and outreach email are coming soon.',
+    outcomes: 'Developed a full funnel strategy, campaign strategy, and a UI prototype. Framer landing page and outreach email are coming soon.',
     learnings: 'The project highlighted the importance of a thorough design thinking journey, detailed persona creation, and iterative wireframing in developing a user-centric solution. Understanding diverse user needs for hyper-personalization was a key takeaway.',
     category: "Strategy & Design",
     duration: "Ongoing",
@@ -114,7 +114,7 @@ export const projectsData: Project[] = [
     techStack: ['Next.js', 'React', 'Tailwind CSS', 'ShadCN', 'Genkit'],
     imageUrl: 'https://placehold.co/400x300.png',
     dataAiHint: 'portfolio website',
-    liveUrl: '#', 
+    liveUrl: '#',
     emoji: '🍽️'
   },
   {
@@ -186,7 +186,3 @@ certificationsData.forEach(cert => {
         `Certification: ${cert.title} by ${cert.issuingBody} (${cert.date}).`
     );
 });
-
-    
-
-  
