@@ -20,7 +20,7 @@ export const caseStudiesData: CaseStudy[] = [
     solution: 'NutriFix is a health-tech concept designed to address these issues. It involves a comprehensive design thinking journey, development of user personas, creation of wireframes, and landing page content. The core of NutriFix is to provide hyper-personalized meal plans tailored to individual user profiles.',
     myRole: 'Strategy & Design Thinking Consultant',
     toolsUsed: ['Figma (UI)', 'Canva (Docs)', 'Notion (Process)'],
-    imageUrls: ['https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
+    imageUrls: ['https://images.unsplash.com/photo-1546069901-ba9599a7e63c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxGb29kfGVufDB8fHx8MTc1MDM1MjIwNXww&ixlib=rb-4.1.0&q=80&w=1080', 'https://placehold.co/600x400.png'],
     dataAiHints: ['health tech', 'meal plan'],
     outcomes: 'Developed a full funnel strategy, campaign strategy, and a UI prototype. A Framer landing page and outreach email are coming soon.',
     learnings: 'The project highlighted the importance of a thorough design thinking journey, detailed persona creation, and iterative wireframing in developing a user-centric solution. Understanding diverse user needs for hyper-personalization was a key takeaway.',
@@ -37,7 +37,7 @@ export const caseStudiesData: CaseStudy[] = [
     solution: 'Developed a comprehensive product strategy, marketing funnel, and prototype for Neutropix, a functional supplement brand. This involved mapping emotional triggers and behavioral psychology insights into the design. The strategy also included brand collaboration mockups, an influencer marketing angle, and product naming.',
     myRole: 'Brand & Product Strategist',
     toolsUsed: ['Canva', 'Notion', 'Google Sheets', 'Google Forms'],
-    imageUrls: ['https://placehold.co/600x400.png', 'https://placehold.co/600x400.png'],
+    imageUrls: ['https://images.unsplash.com/photo-1587440871875-191322ee64b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxSZXNlYXJjaCUyMHxlbnwwfHx8fDE3NTA0MTM5ODR8MA&ixlib=rb-4.1.0&q=80&w=1080', 'https://placehold.co/600x400.png'],
     dataAiHints: ['wellness brand', 'marketing strategy'],
     outcomes: 'Successfully created a full product strategy, marketing funnel, and a prototype. Bonus deliverables included brand collaboration mockups, an influencer marketing plan, and unique product naming.',
     learnings: 'Gained experience in mapping emotional triggers and behavioral psychology insights into tangible design and marketing strategies. Explored effective brand collaboration and influencer engagement models.',
@@ -66,13 +66,12 @@ export const caseStudiesData: CaseStudy[] = [
 ];
 
 export const toolsData: Tool[] = [
-  { id: 'figma', name: 'Firebase studio', icon: '', description: 'UI/UX prototyping, wireframes, landing pages.', category: 'Design' },
+  { id: 'firebase-studio-tool', name: 'Firebase studio', description: 'UI/UX prototyping, wireframes, landing pages. No-code prototypes and app building.', category: 'Design' },
   { id: 'canva', name: 'Canva', icon: '🖼️', description: 'Design storytelling, decks, PDFs, quick graphics.', category: 'Design' },
   { id: 'notion', name: 'Notion', icon: '📝', description: 'Docs, user journey maps, case study writing, project management.', category: 'Productivity' },
   { id: 'google-sheets-excel', name: 'Google Sheets/Excel', icon: '📊', description: 'Market analysis, roadmapping, data storage.', category: 'Analytics' },
   { id: 'miro-figjam', name: 'Miro/FigJam', icon: '💡', description: 'Brainstorms, empathy mapping, workflows, virtual whiteboarding.', category: 'Collaboration' },
   { id: 'typeform-maze', name: 'Typeform/Maze', icon: '❓', description: 'Research, surveys, user testing.', category: 'Analytics' },
-  { id: 'firebase-studio-tool', name: 'Firebase Studio', icon: '🔧', description: 'No-code prototypes and app building.', category: 'Development' },
   { id: 'jira', name: 'Jira', icon: '📊', description: 'For agile project management and tracking tasks.', category: 'Productivity' },
   { id: 'google-analytics', name: 'Google Analytics', icon: '📈', description: 'Understanding user behavior and website performance.', category: 'Analytics' },
   { id: 'slack', name: 'Slack', icon: '💬', description: 'Team communication and collaboration hub.', category: 'Communication' },
@@ -189,3 +188,5 @@ certificationsData.forEach(cert => {
 });
 
     
+
+  
