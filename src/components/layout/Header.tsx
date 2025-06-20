@@ -30,7 +30,7 @@ export default function Header() {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center space-x-2">
           <span role="img" aria-label="Chef emoji" className="text-3xl">🧑‍🍳</span>
-          <span className="font-headline text-2xl font-bold text-primary">SkillDigger</span>
+          <span className="font-headline text-2xl font-bold text-primary">Hello, I’m Ansh.</span>
         </Link>
 
         <div className="hidden md:flex flex-col items-start ml-8">
@@ -65,7 +65,7 @@ export default function Header() {
               <div className="flex flex-col space-y-6">
                 <Link href="/" className="flex items-center space-x-2">
                   <span role="img" aria-label="Chef emoji" className="text-2xl">🧑‍🍳</span>
-                  <span className="font-headline text-xl font-bold text-primary">SkillDigger</span>
+                  <span className="font-headline text-xl font-bold text-primary">Hello, I’m Ansh.</span>
                 </Link>
                 <div className="relative w-full">
                   <Input
