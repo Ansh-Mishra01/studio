@@ -24,6 +24,9 @@ export interface CaseStudy {
   category?: string; // e.g., "Product Management", "UX Design"
   duration?: string; // e.g., "3 weeks", "Jan 2023 - Mar 2023"
   featured?: boolean;
+  notionLink?: string;
+  pitchVideoLink?: string;
+  pitchDeckLink?: string;
 }
 
 export interface Tool {

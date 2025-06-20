@@ -27,7 +27,10 @@ export const caseStudiesData: CaseStudy[] = [
     category: "Strategy & Design",
     duration: "Ongoing",
     featured: true,
-    review: "This project was a fantastic dive into user-centric problem solving from the ground up!"
+    review: "This project was a fantastic dive into user-centric problem solving from the ground up!",
+    notionLink: "https://planet-swan-c7d.notion.site/Nutri-journey-Designing-a-Personalized-Functional-Food-wellness-Ecosystem-20a20c9fcc2b8080a6c4e50cbf04beb8?source=copy_link",
+    pitchVideoLink: "https://drive.google.com/file/d/1FOWfpZGK8H1Rx2dOKubc9YGK54dXSiz7/view?usp=drivesdk",
+    pitchDeckLink: "https://drive.google.com/file/d/1zT_lkbCf3gLKMhqG3Aq9O0-sCUrbKeg0/view?usp=drivesdk"
   },
   {
     slug: 'neutropix-neurowellness-dtc-brand-strategy',
@@ -164,6 +167,7 @@ export const timelineEventsData: TimelineEvent[] = [
     icon: GraduationCap,
   },
 ];
+
 
 export const testimonialsData: Testimonial[] = [
   { id: '1', quote: "Bade Bhai Ji has a knack for understanding user needs and translating them into intuitive designs. A true asset to any team!", author: 'A. Sharma', role: 'Senior PM @ TechSolutions' },

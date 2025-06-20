@@ -1,8 +1,10 @@
 import Image from 'next/image';
+import Link from 'next/link';
 import type { CaseStudy } from '@/lib/types';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
-import { CheckCircle, Users, Settings, Target, Zap, BookOpen } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { CheckCircle, Users, Settings, Target, Zap, BookOpen, Link2, FileText, Video, Presentation } from 'lucide-react';
 
 interface CaseStudyDetailProps {
   caseStudy: CaseStudy;
@@ -24,6 +26,7 @@ const SectionCard: React.FC<{title: string, icon: React.ElementType, children: R
 
 
 export default function CaseStudyDetail({ caseStudy }: CaseStudyDetailProps) {
+  const showDiveDeeperSection = caseStudy.notionLink || caseStudy.pitchVideoLink || caseStudy.pitchDeckLink;
   return (
     <article className="max-w-4xl mx-auto py-8 md:py-12 px-4">
       <header className="mb-10 text-center">
@@ -61,8 +64,8 @@ export default function CaseStudyDetail({ caseStudy }: CaseStudyDetailProps) {
                   <Image 
                     src={url} 
                     alt={`${caseStudy.title} screenshot ${index + 1}`} 
-                    layout="fill" 
-                    objectFit="cover"
+                    fill
+                    style={{ objectFit: 'cover' }}
                     className="hover:scale-105 transition-transform duration-300"
                     data-ai-hint={caseStudy.dataAiHints ? caseStudy.dataAiHints[index % caseStudy.dataAiHints.length] : 'interface design'}
                   />
@@ -92,6 +95,34 @@ export default function CaseStudyDetail({ caseStudy }: CaseStudyDetailProps) {
                 <p className="italic text-foreground/80">{caseStudy.review}</p>
             </CardContent>
           </Card>
+        )}
+
+        {showDiveDeeperSection && (
+           <SectionCard title="Dive Deeper 🔗" icon={Link2}>
+            <div className="flex flex-col sm:flex-row flex-wrap gap-4">
+              {caseStudy.notionLink && (
+                <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary/10">
+                  <Link href={caseStudy.notionLink} target="_blank" rel="noopener noreferrer">
+                    <FileText className="mr-2 h-4 w-4" /> View Notion Case Study
+                  </Link>
+                </Button>
+              )}
+              {caseStudy.pitchVideoLink && (
+                <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary/10">
+                  <Link href={caseStudy.pitchVideoLink} target="_blank" rel="noopener noreferrer">
+                    <Video className="mr-2 h-4 w-4" /> View Pitch Video
+                  </Link>
+                </Button>
+              )}
+              {caseStudy.pitchDeckLink && (
+                <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary/10">
+                  <Link href={caseStudy.pitchDeckLink} target="_blank" rel="noopener noreferrer">
+                    <Presentation className="mr-2 h-4 w-4" /> View Pitch Deck
+                  </Link>
+                </Button>
+              )}
+            </div>
+          </SectionCard>
         )}
       </div>
     </article>
