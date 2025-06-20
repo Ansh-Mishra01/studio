@@ -3,12 +3,20 @@ import type { CaseStudy, Tool, Certification, Skill, Activity, Project, Timeline
 import { Briefcase, GraduationCap, Lightbulb, Users, Zap, BookOpen, CheckCircle, Target, Settings } from 'lucide-react';
 
 export const categoriesData: Category[] = [
-  { id: 'case-studies', title: "Case Studies (Chef's Specials)", emoji: '🧠', description: "Deep dives into my problem-solving adventures and featured work.", href: '/case-studies' },
-  { id: 'tools', title: "Tools & Platforms (My Kitchen Set)", emoji: '🧰', description: "The essential tools and platforms I use to cook up solutions.", href: '/inventory#tools' },
-  { id: 'skills', title: "Skills (My Secret Ingredients)", emoji: '🎯', description: "The key ingredients and capabilities I bring to every project.", href: '/inventory#skills' },
-  { id: 'certifications', title: "Certifications (Sealed Dishes)", emoji: '📜', description: "Official recognitions and validations of my expertise.", href: '/inventory#certifications' },
-  { id: 'activities', title: "Curricular + Extracurricular (Behind the Scenes)", emoji: '🏆', description: "Activities and involvements beyond professional projects.", href: '/inventory#activities' },
-  { id: 'projects', title: "Projects I've Built", emoji: '✨', description: "A collection of side projects, experiments, and coding adventures.", href: '/projects' },
+  {
+    id: 'work-showcase',
+    title: "Work & Case Studies",
+    emoji: '🌟',
+    description: "Explore detailed case studies and innovative projects, showcasing my problem-solving approach and technical skills.",
+    href: '/case-studies'
+  },
+  {
+    id: 'skills-inventory',
+    title: "Skills & Inventory",
+    emoji: '🛠️',
+    description: "A comprehensive look at my tools, skills, certifications, and activities that form my professional toolkit.",
+    href: '/inventory'
+  },
 ];
 
 export const caseStudiesData: CaseStudy[] = [
@@ -209,3 +217,4 @@ toolsData.forEach(tool => {
     `Tool: ${tool.name} (${tool.category}) - ${tool.description || ''}`
   );
 });
+
