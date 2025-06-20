@@ -89,7 +89,7 @@ export const skillsData: Skill[] = [
   { id: 'user-research', name: 'UX Research & Empathy Mapping', type: 'Hard', description: 'Conducting user interviews, surveys, and creating empathy maps.' },
   { id: 'market-research', name: 'Market Research & Competitive Analysis', type: 'Hard', description: 'Analyzing market trends and competitor landscapes.' },
   { id: 'journey-mapping', name: 'Customer Journey Mapping', type: 'Hard', description: 'Visualizing and optimizing user experiences.' },
-  { id: 'prd-writing', name: 'Writing PRDs, Epics & Jira Stories', type: 'Hard', description: 'Documenting product requirements and user stories.' },
+  { id: 'prd-writing', name: 'Writing PRDs & Epics', type: 'Hard', description: 'Documenting product requirements and user stories.' },
   { id: 'product-copywriting', name: 'Storytelling + Copywriting for Product', type: 'Soft', description: 'Crafting compelling narratives and copy for products.' },
   { id: 'design-thinking', name: 'Design Thinking + Sprint Facilitation', type: 'Hard', description: 'Applying design thinking principles and facilitating sprints.' },
   { id: 'prototyping', name: 'Visual + No-Code Prototyping', type: 'Hard', description: 'Creating interactive prototypes using visual and no-code tools.' },
