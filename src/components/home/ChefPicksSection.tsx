@@ -1,11 +1,12 @@
+
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
-import { caseStudiesData, timelineEventsData, testimonialsData } from '@/data/portfolio-data';
-import { Star, MessageSquare, Briefcase, GraduationCap, Lightbulb, Zap, Users, ChevronRight, CheckCircle } from 'lucide-react';
+import { caseStudiesData, timelineEventsData } from '@/data/portfolio-data'; // Removed testimonialsData as it's no longer directly used here
+import { Star, Briefcase, GraduationCap, Lightbulb, Zap, Users, ChevronRight, CheckCircle, Brain, Book, Gamepad, UserCircle, Pocket } from 'lucide-react';
 import type { CaseStudy } from '@/lib/types';
 
 const FeaturedCaseStudyCard = ({ caseStudy }: { caseStudy: CaseStudy }) => (
@@ -14,8 +15,8 @@ const FeaturedCaseStudyCard = ({ caseStudy }: { caseStudy: CaseStudy }) => (
       <Image
         src={caseStudy.imageUrls[0]}
         alt={caseStudy.title}
-        layout="fill"
-        objectFit="cover"
+        fill
+        style={{ objectFit: 'cover' }}
         data-ai-hint={caseStudy.dataAiHints ? caseStudy.dataAiHints[0] : 'project image'}
       />
     </div>
@@ -37,18 +38,25 @@ const FeaturedCaseStudyCard = ({ caseStudy }: { caseStudy: CaseStudy }) => (
   </Card>
 );
 
-const TestimonialCard = ({ testimonial }: { testimonial: typeof testimonialsData[0] }) => (
+const InfoCard: React.FC<{title: string, titleEmoji?: string, icon?: React.ElementType, children: React.ReactNode}> = ({ title, titleEmoji, icon: Icon, children }) => (
   <Card className="bg-card/50 shadow-md">
-    <CardContent className="pt-6">
-      <MessageSquare className="h-8 w-8 text-primary mb-4" />
-      <p className="italic text-foreground/90">&quot;{testimonial.quote}&quot;</p>
-      <p className="mt-4 font-semibold text-right">- {testimonial.author}, <span className="text-muted-foreground">{testimonial.role}</span></p>
+    <CardHeader>
+      <CardTitle className="font-headline text-xl flex items-center">
+        {Icon && <Icon className="h-6 w-6 mr-3 text-primary" />}
+        {titleEmoji && <span className="mr-2 text-2xl" role="img" aria-label={`${title} emoji`}>{titleEmoji}</span>}
+        {title}
+      </CardTitle>
+    </CardHeader>
+    <CardContent className="text-foreground/90 space-y-3">
+      {children}
     </CardContent>
   </Card>
 );
 
+
 export default function ChefPicksSection() {
   const featuredStudies = caseStudiesData.filter(cs => cs.featured).slice(0, 3);
+  const newContentAvailable = true; // Flag to indicate new content is present
 
   return (
     <section id="chefs-picks" className="py-16 md:py-24">
@@ -58,7 +66,7 @@ export default function ChefPicksSection() {
             Chef&apos;s Specials <Star className="inline-block h-8 w-8 text-yellow-400 fill-yellow-400" />
           </h2>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            A taste of my finest work, seasoned with experience and glowing reviews.
+            A taste of my finest work, seasoned with experience.
           </p>
         </div>
 
@@ -73,24 +81,74 @@ export default function ChefPicksSection() {
           <p className="text-center text-muted-foreground mb-16">No featured case studies at the moment. Explore all case studies above!</p>
         )}
         
-        {(testimonialsData.length > 0 || timelineEventsData.length > 0) && <Separator className="my-12 md:my-16" />}
+        {(featuredStudies.length > 0 || newContentAvailable || timelineEventsData.length > 0) && <Separator className="my-12 md:my-16" />}
 
+        {/* New "More About Me" Section */}
+        <div className="mb-16">
+          <h3 className="text-2xl md:text-3xl font-headline font-semibold text-center mb-10">
+            A Deeper Look: My Philosophy & Approach <Lightbulb className="inline-block h-7 w-7 text-primary" />
+          </h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
+            <InfoCard title="My Work Ethos" titleEmoji="💼" icon={Briefcase}>
+              <blockquote className="italic border-l-4 border-primary pl-4 py-2 bg-secondary/30 rounded-r-md">
+                I&apos;m not just a builder — I’m a <strong>listener</strong>, a <strong>connector</strong>, and a <strong>thought partner</strong>.
+                I approach product and design with a coach mindset: empowering ideas, spotting blind spots, and helping teams move from chaos to clarity.
+              </blockquote>
+              <ul className="list-disc list-inside space-y-1 pl-2">
+                <li>I ask the <strong>right questions</strong>, not just give quick answers.</li>
+                <li>I help people <strong>zoom out to strategy</strong> and <strong>zoom in on user pain</strong>.</li>
+                <li>I believe in making people feel <strong>seen, heard, and supported</strong> — not overwhelmed by jargon.</li>
+              </ul>
+              <blockquote className="italic border-l-4 border-primary pl-4 py-2 bg-secondary/30 rounded-r-md">
+                Whether it&apos;s user journeys, career advice, or pitch feedback — I’m the *&quot;Calm Coach&quot;* with frameworks, not force.
+              </blockquote>
+            </InfoCard>
 
-        {/* Testimonials */}
-        {testimonialsData.length > 0 && (
-          <div className="mb-16">
-            <h3 className="text-2xl md:text-3xl font-headline font-semibold text-center mb-8">
-              What Co-Chefs Say <span role="img" aria-label="Speech bubble emoji">💬</span>
-            </h3>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-              {testimonialsData.slice(0,3).map(testimonial => (
-                <TestimonialCard key={testimonial.id} testimonial={testimonial} />
-              ))}
-            </div>
+            <InfoCard title="My Interests" titleEmoji="🌱" icon={Brain}>
+              <p>Fuel That Feeds My Mind:</p>
+              <ul className="list-disc list-inside space-y-1 pl-2">
+                <li>🧠 <strong>Behavioral Design</strong> – Why people do what they do (and how we can shape better habits)</li>
+                <li>📚 <strong>Philosophy + Psychology</strong> – Especially around identity, perception, and emotion</li>
+                <li>🎨 <strong>Visual Storytelling</strong> – Through decks, branding, and poetic product writing</li>
+                <li>🧩 <strong>No-Code Building</strong> – I love rapid prototyping with tools like Firebase, Notion, and GPT</li>
+                <li>🎵 <strong>Music Moodboarding</strong> – Finding that one perfect song for a product vibe or a case study</li>
+              </ul>
+            </InfoCard>
+
+            <InfoCard title="My Hobbies" titleEmoji="🏓" icon={Gamepad}>
+              <p>What Keeps Me Human:</p>
+              <ul className="list-disc list-inside space-y-1 pl-2">
+                <li>🎧 Making emotion-based playlists (yep, I overthink song order )</li>
+                <li>✍️ Journaling + Medium writing — about life, product, and feelings</li>
+                <li>🍜 Cafe hopping to people-watch and take random inspiration notes</li>
+                <li>📹 Creating mock campaigns for imaginary brands</li>
+                <li>🎮 Breaking apps down — like a reverse UX chef dissecting the recipe</li>
+              </ul>
+            </InfoCard>
+
+            <InfoCard title="My Personality + Nature" titleEmoji="✨" icon={UserCircle}>
+               <blockquote className="italic border-l-4 border-primary pl-4 py-2 bg-secondary/30 rounded-r-md">
+                Calm. Observant. Deeply empathetic.
+                I’m the kind of person who speaks less, <strong>thinks more</strong>, and when I do speak — it’s to <strong>connect</strong>, not just reply.
+              </blockquote>
+              <ul className="list-disc list-inside space-y-1 pl-2">
+                <li>🧘‍♂️ <strong>Introvert with extrovert intuition</strong></li>
+                <li>🧠 <strong>Strategic but grounded</strong> — always seeing the bigger picture</li>
+                <li>💬 <strong>Good with silence, better with stories</strong></li>
+                <li>🎯 <strong>Impact over attention</strong> — I don’t want to be famous, I want to be *remembered*</li>
+              </ul>
+            </InfoCard>
           </div>
-        )}
+          <div className="mt-8">
+            <InfoCard title="My Portfolio Caption" titleEmoji="🔥" icon={Pocket}>
+              <blockquote className="text-center italic text-lg md:text-xl text-primary font-semibold py-2">
+                “I’m not just a product thinker. I’m a pattern-seeker, a feeling-finder, and a strategy whisperer. Human-first, always.”
+              </blockquote>
+            </InfoCard>
+          </div>
+        </div>
         
-        {testimonialsData.length > 0 && timelineEventsData.length > 0 && <Separator className="my-12 md:my-16" />}
+        {(newContentAvailable || timelineEventsData.length > 0) && <Separator className="my-12 md:my-16" />}
 
 
         {/* Growth & Journey Timeline */}
@@ -123,7 +181,7 @@ export default function ChefPicksSection() {
                         {event.icon && React.createElement(event.icon, {className: "h-6 w-6 text-accent mt-1"})}
                       </CardHeader>
                       <CardContent>
-                        <p className="text-sm text-muted-foreground">{event.description}</p>
+                        <p className="text-sm text-muted-foreground whitespace-pre-line">{event.description}</p>
                       </CardContent>
                     </Card>
                   </div>
@@ -136,3 +194,4 @@ export default function ChefPicksSection() {
     </section>
   );
 }
+
