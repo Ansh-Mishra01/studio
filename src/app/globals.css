@@ -1,99 +1,99 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 30 56% 88%; /* Light Terracotta */
-    --foreground: 25 55% 20%; /* Dark Brown */
+    --background: 0 0% 98%; /* Very Light Gray (Zomato-like background) */
+    --foreground: 0 0% 10%; /* Dark Gray (for text) */
 
     --card: 0 0% 100%; /* White */
-    --card-foreground: 25 55% 20%; /* Dark Brown */
+    --card-foreground: 0 0% 10%; /* Dark Gray */
 
     --popover: 0 0% 100%; /* White */
-    --popover-foreground: 25 55% 20%; /* Dark Brown */
+    --popover-foreground: 0 0% 10%; /* Dark Gray */
 
-    --primary: 45 100% 52%; /* Mustard Yellow */
-    --primary-foreground: 25 55% 10%; /* Darker Brown for contrast on yellow */
+    --primary: 0 72% 51%; /* Zomato Red */
+    --primary-foreground: 0 0% 100%; /* White (for contrast on red) */
 
-    --secondary: 30 30% 80%; /* Lighter Terracotta variant */
-    --secondary-foreground: 25 55% 10%; /* Darker Brown */
+    --secondary: 0 0% 94%; /* Light Gray (for subtle secondary elements) */
+    --secondary-foreground: 0 0% 10%; /* Dark Gray */
 
-    --muted: 30 30% 85%; /* Muted Terracotta */
-    --muted-foreground: 25 50% 30%; /* Muted Brown */
+    --muted: 0 0% 90%; /* Slightly darker gray than secondary */
+    --muted-foreground: 0 0% 40%; /* Medium Gray */
 
-    --accent: 88 52% 56%; /* Curry Green */
-    --accent-foreground: 0 0% 100%; /* White for contrast on green */
+    --accent: 0 72% 51%; /* Zomato Red (consistent accent) */
+    --accent-foreground: 0 0% 100%; /* White */
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 30 20% 75%; /* Border color related to background */
-    --input: 30 20% 80%; /* Input background */
-    --ring: 45 100% 52%; /* Ring color same as primary */
+    --border: 0 0% 85%; /* Light Gray border */
+    --input: 0 0% 92%; /* Light Gray input background */
+    --ring: 0 72% 51%; /* Zomato Red (for focus rings) */
 
     --radius: 0.5rem;
 
-    --chart-1: 12 76% 61%;
-    --chart-2: 173 58% 39%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
+    --chart-1: 0 72% 61%; /* Adjusted to reddish theme */
+    --chart-2: 0 60% 50%;
+    --chart-3: 0 50% 40%;
+    --chart-4: 0 70% 70%;
+    --chart-5: 0 80% 60%;
 
-    --sidebar-background: 30 40% 85%; /* Sidebar background similar to main but distinct */
-    --sidebar-foreground: 25 55% 20%;
-    --sidebar-primary: 45 100% 52%;
-    --sidebar-primary-foreground: 25 55% 10%;
-    --sidebar-accent: 88 52% 56%;
+    --sidebar-background: 0 0% 96%; /* Sidebar background slightly off-white */
+    --sidebar-foreground: 0 0% 10%;
+    --sidebar-primary: 0 72% 51%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 72% 51%;
     --sidebar-accent-foreground: 0 0% 100%;
-    --sidebar-border: 30 20% 70%;
-    --sidebar-ring: 45 100% 52%;
+    --sidebar-border: 0 0% 80%;
+    --sidebar-ring: 0 72% 51%;
   }
 
   .dark {
-    /* Define dark theme variables if needed, for now keeping it consistent with light */
-    --background: 25 55% 10%; /* Dark Brown */
-    --foreground: 30 56% 88%; /* Light Terracotta */
+    --background: 0 0% 10%; /* Very Dark Gray/Near Black */
+    --foreground: 0 0% 90%; /* Light Gray/Off White for text */
 
-    --card: 25 55% 15%; /* Darker Card */
-    --card-foreground: 30 56% 88%;
+    --card: 0 0% 15%; /* Darker Card */
+    --card-foreground: 0 0% 90%;
 
-    --popover: 25 55% 15%;
-    --popover-foreground: 30 56% 88%;
+    --popover: 0 0% 15%;
+    --popover-foreground: 0 0% 90%;
 
-    --primary: 45 100% 52%; /* Mustard Yellow */
-    --primary-foreground: 25 55% 10%;
+    --primary: 0 72% 51%; /* Zomato Red */
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 25 55% 20%;
-    --secondary-foreground: 30 56% 88%;
+    --secondary: 0 0% 20%; /* Slightly Lighter Dark Gray */
+    --secondary-foreground: 0 0% 90%;
 
-    --muted: 25 55% 25%;
-    --muted-foreground: 30 50% 70%;
+    --muted: 0 0% 25%; /* Medium Dark Gray */
+    --muted-foreground: 0 0% 60%; /* Lighter Medium Gray */
 
-    --accent: 88 52% 56%; /* Curry Green */
+    --accent: 0 72% 51%; /* Zomato Red */
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 25 50% 30%;
-    --input: 25 50% 30%;
-    --ring: 45 100% 52%;
+    --border: 0 0% 30%; /* Dark Gray Border */
+    --input: 0 0% 20%; /* Slightly Lighter Dark Gray Input */
+    --ring: 0 72% 51%; /* Zomato Red */
 
-    --chart-1: 220 70% 50%;
-    --chart-2: 160 60% 45%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%;
+    --chart-1: 0 72% 61%;
+    --chart-2: 0 60% 50%;
+    --chart-3: 0 50% 40%;
+    --chart-4: 0 70% 70%;
+    --chart-5: 0 80% 60%;
 
-    --sidebar-background: 25 55% 12%;
-    --sidebar-foreground: 30 56% 88%;
-    --sidebar-primary: 45 100% 52%;
-    --sidebar-primary-foreground: 25 55% 10%;
-    --sidebar-accent: 88 52% 56%;
+    --sidebar-background: 0 0% 12%;
+    --sidebar-foreground: 0 0% 90%;
+    --sidebar-primary: 0 72% 51%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 72% 51%;
     --sidebar-accent-foreground: 0 0% 100%;
-    --sidebar-border: 25 50% 25%;
-    --sidebar-ring: 45 100% 52%;
+    --sidebar-border: 0 0% 25%;
+    --sidebar-ring: 0 72% 51%;
   }
 }
 
