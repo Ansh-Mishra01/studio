@@ -73,7 +73,8 @@ export default function ChefPicksSection() {
           <p className="text-center text-muted-foreground mb-16">No featured case studies at the moment. Explore all case studies above!</p>
         )}
         
-        <Separator className="my-12 md:my-16" />
+        {(testimonialsData.length > 0 || timelineEventsData.length > 0) && <Separator className="my-12 md:my-16" />}
+
 
         {/* Testimonials */}
         {testimonialsData.length > 0 && (
@@ -89,14 +90,14 @@ export default function ChefPicksSection() {
           </div>
         )}
         
-        {testimonialsData.length > 0 && <Separator className="my-12 md:my-16" />}
+        {testimonialsData.length > 0 && timelineEventsData.length > 0 && <Separator className="my-12 md:my-16" />}
 
 
         {/* Growth & Journey Timeline */}
         {timelineEventsData.length > 0 && (
           <div>
             <h3 className="text-2xl md:text-3xl font-headline font-semibold text-center mb-10">
-              My Culinary Journey <span role="img" aria-label="Scroll emoji">📜</span>
+              My Journey So Far <span role="img" aria-label="Scroll emoji">📜</span>
             </h3>
             <div className="relative">
               {/* Timeline Line */}

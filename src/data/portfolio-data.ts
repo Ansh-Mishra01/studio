@@ -149,10 +149,20 @@ export const projectsData: Project[] = [
 ];
 
 export const timelineEventsData: TimelineEvent[] = [
-  { id: '1', year: '2021', title: 'Started University', description: 'Embarked on my journey in Computer Science & Design.', icon: GraduationCap },
-  { id: '2', year: '2022', title: 'First Internship', description: 'UX Design Intern at a local startup, learned the ropes of user research.', icon: Briefcase },
-  { id: '3', year: '2023', title: 'Led Design Club', description: 'Took initiative to lead the university design club, fostering a creative community.', icon: Users },
-  { id: '4', year: 'Present', title: 'Product Management Focus', description: 'Deepening my knowledge in product strategy and interned as a PM.', icon: Lightbulb },
+  {
+    id: 'schooling',
+    year: 'Class 12 (Commerce) – 2023',
+    title: 'St. George Sr. Sec. School, Bhopal',
+    description: 'Built my foundation in business, finance, and systems thinking.',
+    icon: GraduationCap,
+  },
+  {
+    id: 'graduation',
+    year: 'BBA – 3rd Year (Pursuing)',
+    title: 'MK Ponda College of Business Management, Bhopal',
+    description: 'Currently diving deep into product strategy, business models, and design thinking. Actively building case studies, MVPs, and no-code prototypes.',
+    icon: GraduationCap,
+  },
 ];
 
 export const testimonialsData: Testimonial[] = [
@@ -186,4 +196,3 @@ certificationsData.forEach(cert => {
         `Certification: ${cert.title} by ${cert.issuingBody} (${cert.date}).`
     );
 });
-
