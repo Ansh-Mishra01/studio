@@ -5,7 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
 
 export default function Footer() {
-  const resumeUrl = "https://drive.google.com/file/d/1pzjfk78n-sn8ww0MG-0j0HAp2I_tWlpg/view?usp=drivesdk";
+  const resumeUrl = "https://drive.google.com/file/d/1MKqKCEKhVnH1tmpYX4fiyXf3zYrcaPHa/view?usp=drivesdk";
   const linkedInUrl = "https://www.linkedin.com/in/ansh-mishra-021470367?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app";
   const email = "anshmishra942444@gmail.com";
   const phoneNumber = "+916261330838";
